@@ -4,7 +4,7 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [Unreleased]
+## [0.2.0] - 2026
 
 ### Added
 - Ruby 3.1+ compatibility target and CI matrix for 3.1-3.4.
