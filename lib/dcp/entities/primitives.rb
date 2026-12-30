@@ -1,0 +1,32 @@
+# frozen_string_literal: true
+
+require_relative "primitives/boolean"
+require_relative "primitives/unsigned_integer"
+require_relative "primitives/signed_integer"
+require_relative "primitives/decimal"
+require_relative "primitives/big_unsigned_integer"
+require_relative "primitives/big_integer"
+require_relative "primitives/big_decimal"
+require_relative "primitives/var_unsigned_integer"
+require_relative "primitives/base128_varint"
+require_relative "primitives/unary_integer"
+require_relative "primitives/golomb_util"
+require_relative "primitives/golomb_integer"
+require_relative "primitives/exponential_golomb_integer"
+require_relative "primitives/gamma_golomb_integer"
+require_relative "primitives/rice_integer"
+require_relative "primitives/adaptive_rice_integer"
+require_relative "primitives/elias_gamma_integer"
+require_relative "primitives/elias_delta_integer"
+require_relative "primitives/elias_omega_integer"
+require_relative "primitives/fibonacci_integer"
+require_relative "primitives/boldi_vigna_integer"
+require_relative "primitives/comma_integer"
+require_relative "primitives/escape_integer"
+require_relative "primitives/even_rodeh_integer"
+require_relative "primitives/levenstein_integer"
+require_relative "primitives/start_stop_integer"
+require_relative "primitives/taboo_integer"
+
+module DCP
+end

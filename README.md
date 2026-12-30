@@ -18,7 +18,7 @@ and the gem is licensed under the MIT License.
 gem install dcp-ruby
 ```
 
-Requires Ruby 3.2+.
+Requires Ruby 3.1+ (tested on 3.1–3.4).
 
 ## Usage
 
@@ -27,6 +27,12 @@ require "dcp"
 
 puts DCP::VERSION
 ```
+
+The bit/IO layer, shared utilities and all integer primitives are implemented
+and tested. Remaining codec, container and domain packages are being ported to
+match DCP-Java, DCP-Rust and DCP-Python. Java's `Integer` primitive is exposed
+as `DCP::SignedInteger` because `DCP::Integer` would shadow Ruby's core
+`Integer` constant inside the `DCP` namespace.
 
 ## Development
 

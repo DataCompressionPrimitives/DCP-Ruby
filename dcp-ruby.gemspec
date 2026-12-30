@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
                      "domain primitives for Data Compression Primitives (DCP) in Ruby."
   spec.homepage = "https://github.com/DataCompressionPrimitives/DCP-Ruby"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.2"
+  spec.required_ruby_version = ">= 3.1"
 
   spec.files = Dir.chdir(__dir__) do
     Dir["lib/**/*.rb", "README.md", "LICENSE.md", "CHANGELOG.md"]
