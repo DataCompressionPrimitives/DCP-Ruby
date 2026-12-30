@@ -32,7 +32,9 @@ The full DCP library surface is implemented and tested: bit/IO and metrics,
 integer primitives, entropy models, the complete statistical and dictionary
 codec catalogue, transforms, integrity, seekable chunks, containers, symbols,
 succinct structures, signal, lossy, specialized, graphics, video, audio and
-radio packages. Examples and fixture-backed tests are the next porting stage.
+radio packages, plus runnable examples and fixture-backed tests under
+`examples/` and `test/examples/`. See [examples/README.md](examples/README.md)
+for the example inventory.
 
 Ruby naming notes: Java's `Integer` primitive is exposed as
 `DCP::SignedInteger`, `Array` as `DCP::ArrayPrimitive` (alias `ValuesArray`),

@@ -4,6 +4,17 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.4.0] - 2026
+
+### Added
+- Runnable Ruby examples and fixture-backed tests mirroring DCP-Java, DCP-Rust
+  and DCP-Python: DNA, PNG, JPEG, JPEG 2000, LVQ, MP3-style audio, MP4/VVC/
+  next-gen video, teapot mesh/splat/graph, shared-dictionary telemetry,
+  event-camera Morton, tensor-train, SIREN and codec showcase.
+- Public fixture set under `examples/resources/public/` and
+  `examples/README.md`.
+- Full test suite: 209 runs, 78,961 assertions.
+
 ## [0.3.2] - 2026
 
 ### Fixed
