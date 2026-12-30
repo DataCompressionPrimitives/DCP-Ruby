@@ -28,11 +28,18 @@ require "dcp"
 puts DCP::VERSION
 ```
 
-The bit/IO layer, shared utilities and all integer primitives are implemented
-and tested. Remaining codec, container and domain packages are being ported to
-match DCP-Java, DCP-Rust and DCP-Python. Java's `Integer` primitive is exposed
-as `DCP::SignedInteger` because `DCP::Integer` would shadow Ruby's core
-`Integer` constant inside the `DCP` namespace.
+The full DCP library surface is implemented and tested: bit/IO and metrics,
+integer primitives, entropy models, the complete statistical and dictionary
+codec catalogue, transforms, integrity, seekable chunks, containers, symbols,
+succinct structures, signal, lossy, specialized, graphics, video, audio and
+radio packages. Examples and fixture-backed tests are the next porting stage.
+
+Ruby naming notes: Java's `Integer` primitive is exposed as
+`DCP::SignedInteger`, `Array` as `DCP::ArrayPrimitive` (alias `ValuesArray`),
+and `Symbol` as `DCP::SymbolValue` so Ruby's core constants are not shadowed
+inside the `DCP` namespace. Ruby has no method overloading; APIs use optional
+or keyword arguments and distinct names, and serializable/codec objects use
+`read_from`/`write_to` and `encode_to`/`decode_from` conventions.
 
 ## Development
 

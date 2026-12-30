@@ -1,0 +1,30 @@
+# frozen_string_literal: true
+
+require_relative "dictionary/shared_dictionary_hint"
+require_relative "dictionary/dictionary_codec_support"
+require_relative "dictionary/run_length_codec"
+require_relative "dictionary/move_to_front_codec"
+require_relative "dictionary/delta_codec"
+require_relative "dictionary/stream_delta_encoder"
+require_relative "dictionary/frame_of_reference"
+require_relative "dictionary/byte_stream_split"
+require_relative "dictionary/alp_codec"
+require_relative "dictionary/lz77_match_finder"
+require_relative "dictionary/lz_codec"
+require_relative "dictionary/lzw_codec"
+require_relative "dictionary/bpe_codec"
+require_relative "dictionary/snappy_codec"
+require_relative "dictionary/zstandard_codec"
+require_relative "dictionary/brotli_codec"
+require_relative "dictionary/fsst_codec"
+require_relative "dictionary/dcb_codec"
+require_relative "dictionary/dcz_codec"
+require_relative "dictionary/dictionary_transport_support"
+require_relative "dictionary/roaring_bitmap"
+require_relative "dictionary/morse_codec"
+require_relative "dictionary/varicode_codec"
+require_relative "dictionary/smaz_codec"
+require_relative "dictionary/variable_name_codec"
+
+module DCP
+end

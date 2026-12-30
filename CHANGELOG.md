@@ -4,6 +4,19 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.0] - 2026
+
+### Added
+- Complete Ruby library parity port: entropy models and arithmetic engine,
+  integrity (CRC-32/FT8, SHA-256), transforms and transform graphs, seekable
+  chunk container, all 45 dictionary/statistical codecs, arrays/objects/
+  iterators, symbol model and tries, succinct structures, signal transforms,
+  lossy/quantization primitives, specialized primitives, graphics, video, audio
+  and radio primitives.
+- `ProgressiveHint` and `BitStreamCodec` / `BitStreamSerializable` core
+  contracts.
+- Comprehensive Minitest coverage: 172 runs, 55,871 assertions.
+
 ## [0.2.0] - 2026
 
 ### Added
