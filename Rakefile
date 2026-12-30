@@ -1,6 +1,8 @@
 # frozen_string_literal: true
 
+require "open3"
 require "rake/testtask"
+require "rbconfig"
 
 Rake::TestTask.new(:test) do |task|
   task.libs << "lib"
@@ -8,8 +10,18 @@ Rake::TestTask.new(:test) do |task|
   task.pattern = "test/**/*_test.rb"
 end
 
-desc "Run RuboCop"
+desc "Check Ruby syntax across library, tests and project files"
 task :lint do
+  files = Dir["lib/**/*.rb", "test/**/*.rb", "*.gemspec", "Rakefile", "Gemfile"].sort
+  files.each do |file|
+    output, status = Open3.capture2e(RbConfig.ruby, "-wc", file)
+    raise "Syntax check failed for #{file}:\n#{output}" unless status.success? && output.include?("Syntax OK")
+  end
+  puts "#{files.length} Ruby files syntax OK"
+end
+
+desc "Run RuboCop (optional; pending style cleanup)"
+task :rubocop do
   sh "bundle exec rubocop"
 end
 

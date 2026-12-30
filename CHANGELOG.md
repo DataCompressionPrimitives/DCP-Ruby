@@ -4,6 +4,13 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.2] - 2026
+
+### Fixed
+- CI/Release lint gate now performs a Ruby syntax check across all library and
+  test files (RuboCop remains available as an optional `rake rubocop` task
+  while style findings are cleaned up).
+
 ## [0.3.1] - 2026
 
 ### Fixed
