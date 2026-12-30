@@ -1,0 +1,52 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  RUBYGEMS_API_KEY: ${{ secrets.RUBYGEMS_API_KEY }}
+
+jobs:
+  release:
+    name: Test, build, publish and release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: Test and lint
+        run: |
+          bundle exec rake test
+          bundle exec rake lint
+      - name: Build gem
+        run: gem build dcp-ruby.gemspec
+      - name: Publish to RubyGems
+        if: startsWith(github.ref, 'refs/tags/v') && env.RUBYGEMS_API_KEY != ''
+        env:
+          GEM_HOST_API_KEY: ${{ secrets.RUBYGEMS_API_KEY }}
+        run: gem push dcp-ruby-*.gem
+      - name: Generate checksums
+        run: sha256sum dcp-ruby-*.gem > checksums.txt
+      - name: Create GitHub release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dcp-ruby-*.gem
+            checksums.txt
+          generate_release_notes: true
+          overwrite_files: true

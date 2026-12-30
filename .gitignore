@@ -1,0 +1,23 @@
+# Ruby
+*.gem
+.bundle/
+vendor/bundle/
+Gemfile.lock
+ruby-*.log
+
+# Build and packaging
+pkg/
+build/
+dist/
+*.gemspec.lock
+
+# Test and coverage artifacts
+coverage/
+tmp/
+test/reports/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
