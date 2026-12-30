@@ -20,6 +20,14 @@ task :lint do
   puts "#{files.length} Ruby files syntax OK"
 end
 
+desc "Run tests with line and branch coverage (built-in Coverage, no gems)"
+task :coverage do
+  ENV["COVERAGE"] = "1"
+  ENV["COVERAGE_MIN_LINES"] ||= "99.5"
+  ENV["COVERAGE_MIN_BRANCHES"] ||= "98.0"
+  Rake::Task[:test].invoke
+end
+
 desc "Run RuboCop (optional; pending style cleanup)"
 task :rubocop do
   sh "bundle exec rubocop"

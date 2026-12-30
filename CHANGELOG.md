@@ -4,6 +4,18 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.5.0] - 2026
+
+### Added
+- Built-in line and branch coverage via `rake coverage` (using Ruby's stdlib
+  `Coverage`, no extra gems) with a CI gate of 99.5% lines / 98.0% branches.
+- Coverage tests for fallback definitions, symbol and succinct containers,
+  codec support paths, primitives and domain primitives: 297 tests and 80,484
+  assertions, at 99.82% line and 98.45% branch coverage.
+- README quick start now runs a Huffman round trip of `"compression primitives"`,
+  matching the Java, Rust, Python and Go quick starts, with CI/Release/License
+  badges and coverage documentation.
+
 ## [0.4.0] - 2026
 
 ### Added
