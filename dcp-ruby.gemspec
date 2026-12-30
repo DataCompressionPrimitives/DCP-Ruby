@@ -18,6 +18,8 @@ Gem::Specification.new do |spec|
   end
   spec.require_paths = ["lib"]
 
+  spec.add_dependency "base64"
+
   spec.metadata = {
     "homepage_uri" => "https://datacompressionprimitives.github.io/",
     "source_code_uri" => "https://github.com/DataCompressionPrimitives/DCP-Ruby",

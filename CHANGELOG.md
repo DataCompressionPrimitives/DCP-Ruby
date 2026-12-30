@@ -4,6 +4,12 @@ All notable changes to DCP-Ruby are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.1] - 2026
+
+### Fixed
+- Declared the `base64` runtime dependency so Ruby 3.4+ bundle installs load
+  shared-dictionary transport on CI and in clean gemsets.
+
 ## [0.3.0] - 2026
 
 ### Added
