@@ -1,10 +1,17 @@
 AllCops:
   TargetRubyVersion: 3.2
-  NewCops: enable
+  NewCops: disable
   SuggestExtensions: false
 
 Style/Documentation:
   Enabled: false
 
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
 Metrics/MethodLength:
   Max: 60
+
+Metrics/BlockLength:
+  Exclude:
+    - "**/*.gemspec"
